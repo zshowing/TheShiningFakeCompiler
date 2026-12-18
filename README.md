@@ -49,4 +49,8 @@ python3 build.py --phrase "All work and no play makes Jack a dull boy." --seed 2
 
 本项目致敬斯坦利·库布里克（Stanley Kubrick）执导的经典心理恐怖电影《闪灵》中最令人毛骨悚然的一幕：温迪在全景酒店（Overlook Hotel）的大厅里翻开丈夫杰克·托伦斯写了一整个冬天的“小说手稿”，发现厚厚一叠稿纸上反复敲满的只有同一句谚语——*“All work and no play makes Jack a dull boy.”*
 
-<a href="https://asciinema.org/a/243134" target="_blank"><img src="https://asciinema.org/a/243134.svg" /></a>
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](#快速开始)
+[![Zero Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen.svg)](#快速开始)
+[![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
+
+![TheShiningFakeCompiler Demo](assets/demo.gif)
